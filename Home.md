@@ -1,3 +1,3 @@
-## Welcome to the CSE-327 wiki!
+## Welcome to the CSE-327 Project wiki!
 
 More thing coming soon......... 
