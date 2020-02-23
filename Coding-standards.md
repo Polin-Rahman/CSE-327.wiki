@@ -54,6 +54,7 @@ Indent two spaces when beginning a new block.
 Open braces ("{") do not start a new line.
 Close braces ("}") do start a new line, and are indented with the code they close.
 Comments line up with the block they comment.
+
 ****Example
 for (int i=0; i < args.length; i = i + 1) {
   vals.insertElementAt(new Float (args[i]), i);
