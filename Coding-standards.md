@@ -27,7 +27,7 @@ Class names start with an upper case letter.
 
 
                                          ****Example****
-/**
+
  * Stores the first, middle, and last names for a president. 
  */
 class President {
