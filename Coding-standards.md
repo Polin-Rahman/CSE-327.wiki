@@ -45,6 +45,7 @@ print(), sleep(), setSalary()
                                        ****Comments: Public variables****
 
 Every public variable should be preceded with a descriptive comment using the "Java Doc" notational convention. The comment should describe the purpose for the public variable.
+
 ****Example
 name, age. mobile Number
 
