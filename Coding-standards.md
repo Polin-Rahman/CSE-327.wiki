@@ -18,11 +18,13 @@
 1. Every class should be preceded with a descriptive comment using the "JavaDoc" notational convention.
 2. The comment should describe its purpose of the class.
 3. Class names start with an upper case letter.
+
 Example: String
 
 ****coding standard for Methods:
 
 1. Every method definition should be preceded with a descriptive comment using the "Javadoc" notational convention.
+
 Example: print()
 
 ****coding standard for Indentation:
@@ -31,4 +33,5 @@ Example: print()
 2. Open braces do not start a new line.
 3. Close braces do start a new line, and are indented with the code they close.
 4. Comments line up with the block they comment.
+
 Example:public void removeMyAccountListner( MyActionListner);
