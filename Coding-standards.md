@@ -4,8 +4,8 @@
 2. comment every 3-7 lines of code.
 
 **Example:**
-   /**
-   * The first and last name of this student.
+ /**
+    The first and last name of this student.
    */
 
 3. Be neat.
