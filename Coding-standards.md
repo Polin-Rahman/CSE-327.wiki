@@ -5,7 +5,7 @@
 
 **Example:**
  /**
-    The first and last name of this student.
+    The first and last name of this student
    */
 
 3. Be neat.
