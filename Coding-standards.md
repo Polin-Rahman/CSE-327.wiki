@@ -4,27 +4,27 @@
 2. comment every 3-7 lines of code.
 
 **Example:**
+ /**
+   * The first and last name of this student.
+   */
 
 3. Be neat.
 
 ## Naming convention:
 
 1. Use descriptive names for all variables, function names, constants, and other identifiers.
-2. Class names start with an upper case letter (Variables include parameters)
+2. Class names start with an upper case letter 
 
-**Example:**
+**Example:**  LogicalLayout
 
 3. Variable names start with a lower case letter.
 
-**Example:** 
+**Example:** endOflineMarker
 
 4. Method names start with a lower case letter.
 
-**Example:**
-
-5. Multi-word identifiers are internally capitalized.(except for constants)
-
-**Example:**
+**Example:** incomeAfterTaxes
+ 
 
 ## Coding standard for Classes:
 
