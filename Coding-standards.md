@@ -1,24 +1,23 @@
                                            ****java coding standard****
 ****Basic java Coding Rules to Follow
 
-1.Use descriptive and appropriate names for all identifiers 
-2.Comment every 3-7 lines of code.
-3.Be neat.
+1. Use descriptive and appropriate names for all identifiers(variables, method names, class names, constants, etc.)
+2. comment every 3-7 lines of code.
+3. Be neat.
 
 ****Naming convention:
 
 1. Use descriptive names for all variables, function names, constants, and other identifiers.
-2.Use single letter identifiers only for the counter in loops.
-3.Class names start with an upper case letter.
-4.Variable names start with a lower case letter. 
-5.Method names start with a lower case letter.
-6.Multi-word identifiers are internally capitalized.
+2. Class names start with an upper case letter (Variables include parameters)
+3. Variable names start with a lower case letter. 
+4. Method names start with a lower case letter.
+5. Multi-word identifiers are internally capitalized.(except for constants)
 
 ****coding standard for Classes:
 
-1.Every class should be preceded with a descriptive comment using the "JavaDoc" notational convention.
-2.The comment should describe its purpose of the class.
-3.Class names start with an upper case letter.
+1. Every class should be preceded with a descriptive comment using the "JavaDoc" notational convention.
+2. The comment should describe its purpose of the class.
+3. Class names start with an upper case letter.
 Example: String
 
 ****coding standard for Methods:
