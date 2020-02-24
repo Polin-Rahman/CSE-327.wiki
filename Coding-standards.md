@@ -1,4 +1,4 @@
-                                           ****java coding standard****
+                                           ## java coding standard
 ****Basic java Coding Rules to Follow
 
 1. Use descriptive and appropriate names for all identifiers(variables, method names, class names, constants, etc.)
