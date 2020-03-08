@@ -1,1 +1,1 @@
-[Schema]([https://drive.google.com/open?id=1UjkpL_c3zaJqCRMpe2Re18DozzuYnVcS]
+[SCHEMA](https://drive.google.com/open?id=1UjkpL_c3zaJqCRMpe2Re18DozzuYnVcS)
