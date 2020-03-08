@@ -1,1 +1,1 @@
-[ERD](https://drive.google.com/drive/u/0/folders/1TvA0vWXT1CjMEulU31ku6P0gwHkfW7ln)
+[ERD](https://drive.google.com/file/d/1FYjxrfwokBX_N9ksSpz2xURXRbCBFCrn/view?usp=sharing)
